@@ -318,6 +318,41 @@ section { padding: 96px 0; }
 }
 .card-icon svg { width: 24px; height: 24px; }
 .card p { color: var(--ink-soft); margin: 0; }
+.card p + p:not(.note) { margin-top: 10px; }
+.includes {
+	list-style: none;
+	margin: 14px 0 0;
+	padding: 0;
+	display: grid;
+	gap: 6px;
+	color: var(--ink-soft);
+	font-size: .97rem;
+	line-height: 1.45;
+}
+.includes li { position: relative; padding-left: 22px; }
+/* Checkmark drawn with borders so the list needs no extra markup */
+.includes li::before {
+	content: "";
+	position: absolute;
+	left: 3px;
+	top: .3em;
+	width: 6px;
+	height: 11px;
+	border: solid var(--violet);
+	border-width: 0 2px 2px 0;
+	transform: rotate(45deg);
+}
+.callout {
+	max-width: 760px;
+	margin: 40px auto 0;
+	padding: 28px 32px;
+	background: #fff;
+	border: 1px solid var(--line);
+	border-left: 4px solid var(--violet);
+	border-radius: var(--radius);
+}
+.callout p { color: var(--ink-soft); }
+.callout p:last-child { margin-bottom: 0; }
 .card .note {
 	margin-top: 14px;
 	padding-top: 14px;

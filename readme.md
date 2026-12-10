@@ -45,7 +45,7 @@ The page is one long scroll, linked from the header nav by anchor:
 3. **Services** (`#services`): a card for each service
 4. **Pricing** (`#pricing`): starting prices by weight and coat type
 5. **First visit** (`#first-visit`): how the free meet and greet works
-6. **Contact** (`#contact`): text, call, service area and hours
+6. **Contact** (`#contact`): text, call, location and hours
 
 On small screens a fixed bar at the bottom of the page shows Call and Text buttons.
 
