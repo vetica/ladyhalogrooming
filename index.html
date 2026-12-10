@@ -205,11 +205,13 @@
 		<!-- ===== Pricing ===== -->
 		<section class="pricing" id="pricing" aria-labelledby="pricing-title">
 			<div class="wrap">
-				<div>
-					<svg class="rays" aria-hidden="true"><use href="#i-rays"/></svg>
-					<span class="eyebrow">Pricing</span>
-					<h2 id="pricing-title">Fair, simple pricing</h2>
-					<p>Prices are based on your dog’s <strong>weight</strong> and <strong>coat type</strong>, not breed, so mystery mixes and dogs that aren’t AKC registered get a fair price too.</p>
+				<div class="pricing-intro">
+					<div>
+						<svg class="rays" aria-hidden="true"><use href="#i-rays"/></svg>
+						<span class="eyebrow">Pricing</span>
+						<h2 id="pricing-title">Fair, simple pricing</h2>
+						<p>Prices are based on your dog’s <strong>weight</strong> and <strong>coat type</strong>, not breed, so mystery mixes and dogs that aren’t AKC registered get a fair price too.</p>
+					</div>
 					<div class="factors">
 						<div class="factor">
 							<div class="factor-num">1</div>
@@ -222,28 +224,50 @@
 							<div class="factor-num">2</div>
 							<div>
 								<h3>Coat type</h3>
-								<p>Smooth, double, curly or wire coats each need different handling.</p>
+								<p>Smooth, double, curly or wire coats each need different handling. Not sure which your dog has? I’ll help you figure it out at your consultation.</p>
 							</div>
 						</div>
 					</div>
 				</div>
 
-				<div>
-					<!-- TODO: fill in real starting prices and adjust weight ranges -->
+				<h3 class="table-title">Bath &amp; Brush</h3>
+				<div class="table-scroll" role="region" aria-label="Bath and Brush prices by coat type and weight" tabindex="0">
 					<table class="price-table">
-						<caption class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Starting prices by weight</caption>
+						<caption class="sr-only">Bath and Brush prices by coat type and weight</caption>
 						<thead>
-							<tr><th scope="col">Weight</th><th scope="col">Bath &amp; Brush</th><th scope="col">Bath &amp; Full Haircut</th></tr>
+							<tr><th scope="col">Coat type</th><th scope="col">X-Small<small>Up to 9 lb</small></th><th scope="col">Small<small>10–25 lb</small></th><th scope="col">Medium<small>26–60 lb</small></th><th scope="col">Large<small>61–99 lb</small></th><th scope="col">Giant<small>100+ lb</small></th></tr>
 						</thead>
 						<tbody>
-							<tr><th scope="row">Small<small class="ph">up to 20 lb</small></th><td><small>from</small><span class="ph">$__</span></td><td><small>from</small><span class="ph">$__</span></td></tr>
-							<tr><th scope="row">Medium<small class="ph">21–50 lb</small></th><td><small>from</small><span class="ph">$__</span></td><td><small>from</small><span class="ph">$__</span></td></tr>
-							<tr><th scope="row">Large<small class="ph">51–80 lb</small></th><td><small>from</small><span class="ph">$__</span></td><td><small>from</small><span class="ph">$__</span></td></tr>
-							<tr><th scope="row">Extra large<small class="ph">81 lb +</small></th><td><small>from</small><span class="ph">$__</span></td><td><small>from</small><span class="ph">$__</span></td></tr>
+							<tr><th scope="row">Hairless</th><td class="none"><span aria-hidden="true">—</span><span class="sr-only">Ask for a quote</span></td><td>$43.70</td><td class="none"><span aria-hidden="true">—</span><span class="sr-only">Ask for a quote</span></td><td class="none"><span aria-hidden="true">—</span><span class="sr-only">Ask for a quote</span></td><td class="none"><span aria-hidden="true">—</span><span class="sr-only">Ask for a quote</span></td></tr>
+							<tr><th scope="row">Smooth</th><td>$33.55</td><td>$35.00</td><td>$41.70</td><td>$42.78</td><td>$45.23</td></tr>
+							<tr><th scope="row">Short</th><td>$34.50</td><td>$36.80</td><td>$45.10</td><td>$48.76</td><td>$49.45</td></tr>
+							<tr><th scope="row">Curly &amp; wavy</th><td>$34.30</td><td>$36.20</td><td>$42.25</td><td>$47.25</td><td>$51.35</td></tr>
+							<tr><th scope="row">Natural long-haired / drop</th><td>$35.00</td><td>$37.60</td><td>$45.00</td><td>$52.00</td><td class="none"><span aria-hidden="true">—</span><span class="sr-only">Ask for a quote</span></td></tr>
+							<tr><th scope="row">Combination</th><td>$46.20</td><td>$49.96</td><td>$63.88</td><td>$70.61</td><td>$75.04</td></tr>
+							<tr><th scope="row">Double</th><td class="none"><span aria-hidden="true">—</span><span class="sr-only">Ask for a quote</span></td><td>$56.15</td><td>$63.40</td><td>$72.68</td><td>$79.64</td></tr>
+							<tr><th scope="row">Rustic</th><td class="none"><span aria-hidden="true">—</span><span class="sr-only">Ask for a quote</span></td><td class="none"><span aria-hidden="true">—</span><span class="sr-only">Ask for a quote</span></td><td>$66.00</td><td class="none"><span aria-hidden="true">—</span><span class="sr-only">Ask for a quote</span></td><td class="none"><span aria-hidden="true">—</span><span class="sr-only">Ask for a quote</span></td></tr>
+							<tr><th scope="row">Wire</th><td>$58.20</td><td>$69.10</td><td>$73.67</td><td>$92.43</td><td>$100.00</td></tr>
+							<tr><th scope="row">Heavy</th><td>$73.00</td><td>$82.37</td><td>$104.78</td><td>$113.58</td><td>$119.42</td></tr>
+							<tr><th scope="row">Corded</th><td>$63.00</td><td>$83.00</td><td>$143.25</td><td>$172.75</td><td>$183.12</td></tr>
 						</tbody>
 					</table>
-					<p class="table-note">Starting prices shown. Your exact quote is confirmed at your free consultation after a look at your dog’s coat. Hand-stripping and add-ons are priced separately.</p>
 				</div>
+
+				<h3 class="table-title">Hand-stripping <span class="tag">Wire coats only</span></h3>
+				<div class="table-scroll" role="region" aria-label="Hand-stripping prices by weight" tabindex="0">
+					<table class="price-table">
+						<caption class="sr-only">Hand-stripping prices by weight</caption>
+						<thead>
+							<tr><th scope="col">Service</th><th scope="col">X-Small<small>Up to 9 lb</small></th><th scope="col">Small<small>10–25 lb</small></th><th scope="col">Medium<small>26–60 lb</small></th><th scope="col">Large<small>61–99 lb</small></th><th scope="col">Giant<small>100+ lb</small></th></tr>
+						</thead>
+						<tbody>
+							<tr><th scope="row">Hand-strip only, no bath</th><td>$63.00</td><td>$80.00</td><td>$100.00</td><td>$123.00</td><td>$146.00</td></tr>
+							<tr><th scope="row">Hand-strip &amp; bath</th><td>$110.00</td><td>$135.00</td><td>$168.00</td><td>$196.00</td><td>$226.00</td></tr>
+						</tbody>
+					</table>
+				</div>
+
+				<p class="table-note">A dash means there’s no set price for that coat and size, so ask for a quote. Bath &amp; Full Haircut prices depend on your dog’s coat and the style you want, and are quoted at your free consultation.</p>
 			</div>
 		</section>
 

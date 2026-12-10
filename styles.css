@@ -374,13 +374,14 @@ section { padding: 96px 0; }
 }
 
 /* ---------- Pricing ---------- */
-.pricing .wrap {
+.pricing-intro {
 	display: grid;
-	grid-template-columns: .9fr 1.1fr;
+	grid-template-columns: 1.1fr .9fr;
 	gap: 64px;
-	align-items: start;
+	align-items: end;
+	margin-bottom: 56px;
 }
-.factors { display: grid; gap: 18px; margin-top: 28px; }
+.factors { display: grid; gap: 18px; }
 .factor { display: flex; gap: 16px; }
 .factor-num {
 	flex: none;
@@ -396,38 +397,62 @@ section { padding: 96px 0; }
 .factor h3 { margin-bottom: 4px; font-size: 1.08rem; }
 .factor p { color: var(--ink-soft); margin: 0; }
 
-.price-table {
-	width: 100%;
-	border-collapse: separate;
-	border-spacing: 0;
-	background: #fff;
+.table-title { margin: 40px 0 14px; font-size: 1.35rem; }
+.table-title:first-of-type { margin-top: 0; }
+/* Wide tables scroll sideways on phones instead of squeezing */
+.table-scroll {
+	overflow-x: auto;
 	border: 1px solid var(--line);
 	border-radius: var(--radius);
 	box-shadow: var(--shadow);
-	overflow: hidden;
+	background: #fff;
+}
+.table-scroll:focus-visible { outline: 3px solid rgb(138 83 162 / 45%); outline-offset: 3px; }
+.price-table {
+	width: 100%;
+	min-width: 640px;
+	border-collapse: separate;
+	border-spacing: 0;
+	font-variant-numeric: tabular-nums;
 }
 .price-table th, .price-table td {
-	padding: 16px 20px;
-	text-align: left;
+	padding: 13px 18px;
+	text-align: right;
 	border-bottom: 1px solid var(--line);
 }
-.price-table tr:last-child td { border-bottom: 0; }
+.price-table th:first-child { text-align: left; }
+.price-table tbody tr:last-child > * { border-bottom: 0; }
 .price-table thead th {
 	background: var(--crest);
 	color: #fff;
 	font: 700 .95rem/1.2 var(--serif);
 	border-bottom: 0;
+	vertical-align: bottom;
+	white-space: nowrap;
 }
-.price-table tbody th { font-weight: 600; }
-.price-table tbody th small { display: block; font-weight: 400; color: var(--ink-soft); }
+.price-table thead th small { display: block; margin-top: 4px; font: 400 .8rem/1.2 var(--sans); opacity: .85; }
+.price-table tbody th { font-weight: 600; white-space: nowrap; }
+.price-table tbody tr:nth-child(even) > * { background: var(--mist); }
+.price-table tbody tr:hover > * { background: var(--lavender); }
 .price-table td { font-family: var(--serif); color: var(--royal); font-weight: 700; white-space: nowrap; }
-.price-table td small { font: 400 .8rem var(--sans); color: var(--ink-soft); margin-right: 4px; }
-.table-note { font-size: .93rem; color: var(--ink-soft); margin-top: 16px; }
+.price-table td.none { color: var(--ink-soft); font-weight: 400; }
+/* Keep the coat type visible while scrolling sideways */
+.price-table th:first-child { position: sticky; left: 0; z-index: 1; background: #fff; }
+.price-table thead th:first-child { background: var(--royal-deep); }
+.table-note { font-size: .93rem; color: var(--ink-soft); margin: 18px 0 0; max-width: 70ch; }
+.sr-only {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip: rect(0 0 0 0);
+	white-space: nowrap;
+}
 @media (max-width: 860px) {
-	.pricing .wrap { grid-template-columns: 1fr; gap: 40px; }
+	.pricing-intro { grid-template-columns: 1fr; gap: 32px; margin-bottom: 44px; }
 }
 @media (max-width: 480px) {
-	.price-table th, .price-table td { padding: 12px 12px; font-size: .95rem; }
+	.price-table th, .price-table td { padding: 11px 12px; font-size: .95rem; }
 }
 
 /* ---------- First visit ---------- */
